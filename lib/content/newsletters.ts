@@ -7,6 +7,11 @@ export type NewsletterIssue = {
 /** PDF/Word files live in `public/newsletter/` and are served at `/newsletter/<filename>`. */
 export const PO_BASKETBALL_NEWSLETTERS: NewsletterIssue[] = [
   {
+    issue: 12,
+    title: "P-O Dribble Drive Coaches Newsletter — December 3, 2026",
+    filename: "PO_Dribble_Drive_Newsletter_Dec_03_2026.docx",
+  },
+  {
     issue: 11,
     title: "P-O Dribble Drive Coaches Newsletter — November 25, 2026",
     filename: "PO_Dribble_Drive_Newsletter_Nov_25_2026.docx",
