@@ -123,6 +123,30 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
               </p>
             ) : null}
             <RichTextRenderer html={post.content} />
+            {post.gallery && post.gallery.length > 0 ? (
+              <div className="mt-12 grid gap-6 sm:grid-cols-2">
+                {post.gallery.map((image) => (
+                  <figure
+                    key={image.path}
+                    className="overflow-hidden rounded-2xl border border-white/10 bg-gunmetal/20"
+                  >
+                    <Image
+                      src={image.path}
+                      alt={image.alt}
+                      width={image.width ?? 1600}
+                      height={image.height ?? 900}
+                      sizes="(min-width: 896px) 448px, 100vw"
+                      className="h-auto w-full"
+                    />
+                    {image.caption ? (
+                      <figcaption className="px-4 py-3 text-sm text-mountie-silver">
+                        {image.caption}
+                      </figcaption>
+                    ) : null}
+                  </figure>
+                ))}
+              </div>
+            ) : null}
           </div>
         </section>
       </article>

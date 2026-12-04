@@ -1,6 +1,7 @@
 import { cache } from "react";
 import { withDatabase } from "@/lib/db/with-database";
 import BlogPost from "@/models/BlogPost";
+import { STATIC_NEWS_POSTS } from "@/lib/content/news-posts";
 import type { BlogPostDocument } from "@/types";
 
 function serializePost(doc: BlogPostDocument): BlogPostDocument {
@@ -18,38 +19,53 @@ function serializePost(doc: BlogPostDocument): BlogPostDocument {
   };
 }
 
+/** Merge code-managed posts with database posts (database wins on same slug). */
+function mergeWithStaticPosts(posts: BlogPostDocument[]): BlogPostDocument[] {
+  const slugs = new Set(posts.map((post) => post.slug));
+  const extras = STATIC_NEWS_POSTS.filter(
+    (post) => post.status === "published" && !slugs.has(post.slug),
+  );
+
+  return [...posts, ...extras].sort(
+    (a, b) =>
+      (b.publishedAt ? b.publishedAt.getTime() : 0) -
+      (a.publishedAt ? a.publishedAt.getTime() : 0),
+  );
+}
+
 export const getPublishedPosts = cache(
   async (limit?: number): Promise<BlogPostDocument[]> => {
-    return withDatabase(async () => {
-      let query = BlogPost.find({ status: "published" }).sort({
-        publishedAt: -1,
-        createdAt: -1,
-      });
-
-      if (limit) {
-        query = query.limit(limit);
-      }
-
-      const posts = await query.lean<BlogPostDocument[]>();
+    const dbPosts = await withDatabase(async () => {
+      const posts = await BlogPost.find({ status: "published" })
+        .sort({ publishedAt: -1, createdAt: -1 })
+        .lean<BlogPostDocument[]>();
       return posts.map(serializePost);
-    }, []);
+    }, [] as BlogPostDocument[]);
+
+    const merged = mergeWithStaticPosts(dbPosts);
+    return limit ? merged.slice(0, limit) : merged;
   },
 );
 
 export const getPostBySlug = cache(
   async (slug: string): Promise<BlogPostDocument | null> => {
-    return withDatabase(async () => {
+    const normalized = slug.trim().toLowerCase();
+    const dbPost = await withDatabase(async () => {
       const post = await BlogPost.findOne({
-        slug: slug.trim().toLowerCase(),
+        slug: normalized,
         status: "published",
       }).lean<BlogPostDocument>();
 
-      if (!post) {
-        return null;
-      }
+      return post ? serializePost(post) : null;
+    }, null as BlogPostDocument | null);
 
-      return serializePost(post);
-    }, null);
+    return (
+      dbPost ??
+      STATIC_NEWS_POSTS.find(
+        (post) => post.slug === normalized && post.status === "published",
+      ) ??
+      null
+    );
   },
 );
 

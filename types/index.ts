@@ -212,6 +212,8 @@ export interface BlogPostDocument {
   excerpt?: string;
   content: string;
   coverImage?: ImageObject;
+  /** Extra photos shown under the article (code-managed posts only). */
+  gallery?: ImageObject[];
   authorName?: string;
   publishedAt?: Date;
   tags?: string[];
