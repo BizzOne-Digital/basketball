@@ -44,4 +44,156 @@ export const STATIC_NEWS_POSTS: BlogPostDocument[] = [
     tags: ["announcement", "community", "winter-season"],
     status: "published",
   },
+  ...[
+    {
+      slug: "varsity-road-win-at-west-branch",
+      title: "Road Win at West Branch: Varsity Wins 55-39",
+      excerpt:
+        "The P-O varsity boys basketball team won on the road at West Branch, 55-39. Four players earned team awards.",
+      date: "2026-12-16T21:00:00-05:00",
+      image: "varsity-road-win-west-branch",
+      height: 1250,
+      alt: "P-O Boys Basketball road win graphic: P-O 55, West Branch 39, with the varsity team in the locker room and player awards",
+      tags: ["varsity", "recap"],
+      content: `<p>The Mounties picked up a road win at West Branch, taking the game 55-39.</p>
+<h2>Player Awards</h2>
+<ul>
+<li><strong>Nick DeSimone</strong> — Went to Work &amp; Leadership</li>
+<li><strong>David Kendziora</strong> — Lock Down</li>
+<li><strong>Mason Klingler</strong> — Championship</li>
+<li><strong>Dylan Novais</strong> — Energy</li>
+</ul>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-b-edges-west-branch-18-17",
+      title: "Mounties Edge West Branch: Junior High B Wins 18-17",
+      excerpt:
+        "The P-O Junior High B team held on for an 18-17 win at West Branch. Israel Davis led with 13 points and seven rebounds.",
+      date: "2026-12-16T20:00:00-05:00",
+      image: "jh-b-west-branch-dec-16",
+      height: 1314,
+      alt: "The Mountie Musket recap: Mounties edge West Branch 18-17, with Israel Davis as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Israel Davis scored 13 points and grabbed seven rebounds as Philipsburg-Osceola edged West Branch 18-17.</p>
+<p>P-O led 12-9 at halftime and held on for the win. The Mounties recorded nine steals and committed just three turnovers. Santino Reinke hit a three-pointer and Nolan Potter added two points.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Israel Davis, No. 25</strong> — 13 points, 7 rebounds, 3 steals.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-a-rallies-past-west-branch-43-34",
+      title: "Mounties Rally Past West Branch: Junior High A Wins 43-34",
+      excerpt:
+        "The P-O Junior High A team came back from a nine-point halftime deficit to win 43-34. Rylan Wooster had 17 points and 11 rebounds.",
+      date: "2026-12-16T19:00:00-05:00",
+      image: "jh-a-west-branch-dec-16",
+      height: 1314,
+      alt: "The Mountie Musket recap: Mounties rally past West Branch 43-34, with Rylan Wooster as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Rylan Wooster posted 17 points and 11 rebounds as Philipsburg-Osceola rallied from a nine-point halftime deficit to beat West Branch 43-34.</p>
+<p>P-O outscored West Branch 16-4 in the third quarter to take a 33-30 lead, then held West Branch to four points in the fourth. Israel Davis scored 12 points and Jace Potter added eight. Both hit two three-pointers.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Rylan Wooster, No. 24</strong> — 17 points, 11 rebounds, 5 steals, 2 assists.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-b-tops-park-forest-31-21",
+      title: "Mounties Top Park Forest: Junior High B Earns 31-21 Home Win",
+      excerpt:
+        "Israel Davis scored 20 points and grabbed nine rebounds as the P-O Junior High B team beat Park Forest 31-21.",
+      date: "2026-12-15T21:00:00-05:00",
+      image: "jh-b-park-forest-dec-15",
+      height: 1314,
+      alt: "The Mountie Musket recap: Mounties top Park Forest 31-21, with Israel Davis as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Israel Davis scored 20 points and grabbed nine rebounds as Philipsburg-Osceola beat Park Forest 31-21 at home.</p>
+<p>P-O led 19-11 at halftime and held Park Forest to two points in the fourth quarter. Jace Potter added six points and two steals. The Mounties finished with 25 rebounds and eight steals.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Israel Davis, No. 25</strong> — 20 points, 9 rebounds, 3 steals.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-b-rallies-past-bald-eagle-area-29-27",
+      title: "Mounties Rally to Win: Junior High B Edges Bald Eagle Area 29-27",
+      excerpt:
+        "The P-O Junior High B team came back in the fourth quarter to win its home opener on Camo Night, 29-27.",
+      date: "2026-12-09T21:00:00-05:00",
+      image: "jh-b-bald-eagle-dec-9",
+      height: 1314,
+      alt: "The Mountie Musket recap: Mounties edge Bald Eagle Area 29-27, with Israel Davis as player spotlight",
+      extraImage: {
+        file: "jh-b-bald-eagle-dec-9-alt",
+        height: 1428,
+        alt: "The Mountie Musket recap: Mounties rally to win, with Jace Potter as player spotlight",
+        caption: "Player spotlight: Jace Potter, No. 23",
+      },
+      tags: ["junior-high", "recap"],
+      content: `<p>Israel Davis scored a team-high 14 points as Philipsburg-Osceola beat Bald Eagle Area 29-27 in its home opener on Camo Night.</p>
+<p>The Mounties trailed 20-18 entering the fourth quarter, then outscored Bald Eagle Area 11-7 to earn the win. Davis scored seven of his points in the fourth. Jace Potter, Nolan Potter and Santino Reinke added five points apiece. Davis and Nolan Potter each had four steals.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Israel Davis, No. 25</strong> — 14 points, 4 steals, 3 rebounds.</p>
+<p><strong>Jace Potter, No. 23</strong> — 5 points.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "varsity-falls-to-bald-eagle-area-55-51",
+      title: "Mounties Fall By Four: Bald Eagle Area Edges P-O 55-51",
+      excerpt:
+        "Nick DeSimone led P-O with 15 points and David Kendziora added 14 in the varsity home opener on Camo Night.",
+      date: "2026-12-09T21:30:00-05:00",
+      image: "varsity-bald-eagle-dec-9",
+      height: 1500,
+      alt: "The Mountie Musket recap: Bald Eagle Area 55, Philipsburg-Osceola 51, with the Mountie coaches talking to the team",
+      tags: ["varsity", "recap"],
+      content: `<p>Bald Eagle Area edged Philipsburg-Osceola 55-51 in the varsity home opener on Camo Night at P-O High School.</p>
+<p>The Mounties and Eagles were tied 15-15 after the first quarter. Bald Eagle Area led 29-27 at halftime and 40-36 entering the fourth. Both teams scored 15 in the final period.</p>
+<p>Nick DeSimone led Philipsburg-Osceola with 15 points, and David Kendziora added 14.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "varsity-falls-to-central-cambria-83-54",
+      title: "Mounties Rally in Third: Central Cambria Wins 83-54",
+      excerpt:
+        "Nick DeSimone scored 20 points on Jersey Night. P-O scored 23 in the third quarter in the varsity crossover.",
+      date: "2026-12-11T21:00:00-05:00",
+      image: "varsity-central-cambria-dec-11",
+      height: 1314,
+      alt: "The Mountie Musket recap: Central Cambria wins 83-54, with David Kendziora as player spotlight",
+      tags: ["varsity", "recap"],
+      content: `<p>Philipsburg-Osceola scored 23 points in the third quarter to cut Central Cambria's lead to 56-44 at P-O High School.</p>
+<p>The Red Devils answered with 27 points in the fourth to win the varsity crossover, 83-54. Nick DeSimone led the Mounties with 20 points on Jersey Night. David Kendziora added 10. John Brouse led Central Cambria with 30.</p>
+<h2>Player Spotlight</h2>
+<p><strong>David Kendziora, No. 12</strong> — 10 points.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+  ].map(
+    (r): BlogPostDocument => ({
+      slug: r.slug,
+      title: r.title,
+      excerpt: r.excerpt,
+      content: r.content,
+      coverImage: {
+        path: `/images/news/recap-${r.image}.jpg`,
+        alt: r.alt,
+        width: 1000,
+        height: r.height,
+      },
+      gallery: r.extraImage
+        ? [
+            {
+              path: `/images/news/recap-${r.extraImage.file}.jpg`,
+              alt: r.extraImage.alt,
+              width: 1000,
+              height: r.extraImage.height,
+              caption: r.extraImage.caption,
+            },
+          ]
+        : undefined,
+      authorName: "The Mountie Musket Staff",
+      publishedAt: new Date(r.date),
+      tags: r.tags,
+      status: "published",
+    }),
+  ),
 ];

@@ -1,6 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { formatDate, resolveImageAlt, resolveNewsImage } from "@/lib/images";
+import {
+  formatDate,
+  isPortraitCover,
+  resolveImageAlt,
+  resolveNewsImage,
+} from "@/lib/images";
 import type { BlogPostDocument } from "@/types";
 
 interface NewsCardProps {
@@ -23,7 +28,7 @@ export function NewsCard({ post, featured }: NewsCardProps) {
           src={src}
           alt={resolveImageAlt(post.coverImage, post.title)}
           fill
-          className={`object-cover transition-transform duration-700 group-hover:scale-105 ${src.startsWith("/api/uploads/") ? "object-top" : ""}`}
+          className={`object-cover transition-transform duration-700 group-hover:scale-105 ${src.startsWith("/api/uploads/") || isPortraitCover(post) ? "object-top" : ""}`}
         />
       </div>
       <div className="flex flex-col gap-3 p-6">

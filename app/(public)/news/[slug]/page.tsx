@@ -11,6 +11,7 @@ import { buildArticleJsonLd } from "@/lib/seo/jsonld";
 import {
   formatDate,
   resolveImageAlt,
+  isPortraitCover,
   resolveNewsImage,
 } from "@/lib/images";
 
@@ -105,13 +106,13 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
 
         <section className="py-16">
           <div className="mx-auto max-w-4xl px-4 lg:px-8">
-            {coverSrc.startsWith("/api/uploads/") ? (
+            {coverSrc.startsWith("/api/uploads/") || isPortraitCover(post) ? (
               <figure className="mb-10 overflow-hidden rounded-2xl border border-white/10 bg-gunmetal/20">
                 <Image
                   src={coverSrc}
                   alt={resolveImageAlt(post.coverImage, post.title)}
-                  width={1089}
-                  height={1445}
+                  width={post.coverImage?.width ?? 1089}
+                  height={post.coverImage?.height ?? 1445}
                   sizes="(min-width: 896px) 896px, 100vw"
                   className="mx-auto h-auto w-full max-w-2xl"
                 />

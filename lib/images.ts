@@ -197,3 +197,9 @@ export function formatDate(date?: Date | string | null): string {
     year: "numeric",
   }).format(value);
 }
+
+/** True for tall graphics (e.g. game-recap posters) that should be shown uncropped. */
+export function isPortraitCover(post: { coverImage?: ImageObject | null }): boolean {
+  const image = post.coverImage;
+  return Boolean(image?.width && image?.height && image.height > image.width);
+}
