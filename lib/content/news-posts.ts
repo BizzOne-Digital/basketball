@@ -44,6 +44,60 @@ export const STATIC_NEWS_POSTS: BlogPostDocument[] = [
     tags: ["announcement", "community", "winter-season"],
     status: "published",
   },
+  {
+    slug: "select-league-press-week-2-recap",
+    title: "The Select League Press: Week 2 Recap",
+    excerpt:
+      "Week 2 of the P-O Select Elementary Winter League at P-O Middle School, with final scores, player highlights and game posters.",
+    content: `<p>What a Sunday of basketball at P-O Middle School! On December 6, our 3rd/4th Grade Select League teams took the court for Week 2, including an all-Mounties matchup and a second-half comeback by Clearfield Country Butcher.</p>
+<h2>Week 2 Final Scores</h2>
+<ul>
+<li>Mifflin County 4th Grade Purple 29, Mo Valley Yellow 1</li>
+<li>Mifflin County Huskies 24, Mo Valley Yellow 6</li>
+<li>Mifflin County 4th Grade Purple 25, Mifflin County Huskies 12</li>
+<li>Clearfield Country Butcher 18, P-O 3rd Grade 11</li>
+<li>P-O 4th Grade 58, P-O 3rd Grade 11</li>
+<li>P-O 4th Grade 33, Clearfield Country Butcher 6</li>
+<li>Punxsutawney 25, Mo Valley Black 10</li>
+<li>Punxsutawney 53, West Branch 1</li>
+<li>Bellwood 21, Mo Valley Black 14</li>
+<li>Bellwood 35, West Branch 4</li>
+</ul>
+<h2>Around the League</h2>
+<p>J. Crist scored 26 points in the all-Mounties game, and G. Willis led P-O's fourth graders with 13 against Clearfield. Clearfield rallied from a 6-4 halftime deficit to beat P-O's third graders, outscoring the Mounties 14-5 after the break.</p>
+<p>Mifflin County Purple won both of its games, with Stetson Bordell scoring nine against Mo Valley Yellow and Karis Jordan scoring 13 against the Huskies. The Huskies earned a win of their own behind eight points apiece from Miles Harbor and Henry Kauffman.</p>
+<p>Punxsutawney and Bellwood also picked up two wins each. Bennett Roberts scored 14 against Mo Valley Black, Hold Hanley scored 18 against West Branch, and Landon Hettinger put up 18 for Bellwood against West Branch. Jaxon Jordan scored 10 for Mo Valley Black against Bellwood.</p>
+<p>Thank you to the players, coaches, officials, volunteers, and families who made Week 2 possible. See the game posters below for more from each game. See you back on the court for Week 3! Current records are on the <a href="/standings">Select League Standings</a> page.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>
+<p>#SelectLeaguePress #POSelectBasketball #WhenLHACMeetsICC</p>`,
+    coverImage: {
+      path: "/images/news/select-w2-po-4th-po-3rd.jpg",
+      alt: "The Select League Press poster: P-O Fourth Grade wins all-Mounties matchup 58-11 over P-O Third Grade",
+      width: 900,
+      height: 1200,
+    },
+    gallery: [
+      ["mc-purple-mo-valley-yellow", "Mifflin County 4th Grade Purple 29, Mo Valley Yellow 1"],
+      ["huskies-mo-valley-yellow", "Mifflin County Huskies 24, Mo Valley Yellow 6"],
+      ["mc-purple-huskies", "Mifflin County 4th Grade Purple 25, Mifflin County Huskies 12"],
+      ["clearfield-po-3rd", "Clearfield Country Butcher 18, P-O 3rd Grade 11"],
+      ["po-4th-clearfield", "P-O 4th Grade 33, Clearfield Country Butcher 6"],
+      ["punxsutawney-mo-valley-black", "Punxsutawney 25, Mo Valley Black 10"],
+      ["punxsutawney-west-branch", "Punxsutawney 53, West Branch 1"],
+      ["bellwood-mo-valley-black", "Bellwood 21, Mo Valley Black 14"],
+      ["bellwood-west-branch", "Bellwood 35, West Branch 4"],
+    ].map(([file, score]) => ({
+      path: `/images/news/select-w2-${file}.jpg`,
+      alt: `The Select League Press poster: ${score}`,
+      width: 900,
+      height: 1200,
+      caption: score,
+    })),
+    authorName: "The Select League Press",
+    publishedAt: new Date("2026-12-06T21:14:00-05:00"),
+    tags: ["select-league", "recap", "week-2"],
+    status: "published",
+  },
   ...[
     {
       slug: "varsity-road-win-at-west-branch",

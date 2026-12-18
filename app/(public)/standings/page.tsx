@@ -61,8 +61,8 @@ export default async function StandingsPage() {
               <Image
                 src={d.image.path}
                 alt={d.image.alt}
-                width={1122}
-                height={1402}
+                width={d.image.width ?? 1122}
+                height={d.image.height ?? 1402}
                 className="mt-6 h-auto w-full rounded-xl"
               />
             ) : null}
