@@ -206,6 +206,66 @@ export const STATIC_NEWS_POSTS: BlogPostDocument[] = [
 <p><strong>One Team. One Goal. One Purpose.</strong></p>`,
     },
     {
+      slug: "varsity-clearfield-64-48-1976-team-anniversary",
+      title: "Clearfield Pulls Away in Fourth as P-O Honors Its 1976 Mounties",
+      excerpt:
+        "Nick DeSimone scored 12 points as the varsity fell to Clearfield 64-48. P-O also marked the 50th anniversary of its 1976 boys basketball team.",
+      date: "2026-12-21T17:36:00-05:00",
+      image: "varsity-clearfield-dec-21",
+      height: 1310,
+      alt: "The Mountie Musket recap: Clearfield wins 64-48 as P-O honors its 1976 team on its 50th anniversary, with Nick DeSimone as player spotlight",
+      tags: ["varsity", "recap", "alumni"],
+      content: `<p>Nick DeSimone scored a team-high 12 points as the Philipsburg-Osceola varsity boys fell to Clearfield 64-48 on Monday at P-O High School. The evening also marked the 50th anniversary of P-O's 1976 boys basketball team.</p>
+<p>Clearfield led 8-6 after the first quarter and extended its advantage to 26-19 at halftime. P-O had its best offensive quarter in the third, scoring 18 points to stay within eight at 45-37 heading into the fourth. The Bison then outscored the Mounties 19-11 in the final period to secure the win.</p>
+<p>David Kendziora added 11 points for P-O, and L. Beish finished with 10. J. Kendziora scored eight, and Dylan Novais chipped in seven.</p>
+<h2>Honoring the 1976 Mounties</h2>
+<p>P-O welcomed members of the 1976 team back to the gym for the anniversary recognition. The alumni joined the current Mounties and their coaches for a group photo in front of a banner that read, "Alumni, thank you for paving the way!"</p>
+<h2>Scoring by Quarter</h2>
+<ul>
+<li>Clearfield: 8, 18, 19, 19 — 64</li>
+<li>P-O: 6, 13, 18, 11 — 48</li>
+</ul>
+<h2>Player Spotlight</h2>
+<p><strong>Nick DeSimone, No. 13</strong> — 12 points.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-a-falls-to-clearfield-41-30",
+      title: "Clearfield Pulls Away in Second Half to Top Junior High Mounties",
+      excerpt:
+        "Rylan Wooster scored 14 points and Santino Reinke hit three 3-pointers as the Junior High A team fell to Clearfield 41-30.",
+      date: "2026-12-21T17:27:00-05:00",
+      image: "jh-a-clearfield-dec-21",
+      height: 1311,
+      alt: "The Mountie Musket recap: Clearfield wins Junior High A game 41-30, with Rylan Wooster as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Rylan Wooster scored a team-high 14 points, and Santino Reinke hit three 3-pointers as the Philipsburg-Osceola Junior High A Team fell to Clearfield 41-30 on Monday at P-O High School.</p>
+<p>The Mounties led 12-9 after the first quarter and held a 15-14 edge at halftime. Clearfield took control in the third, outscoring P-O 14-6 to turn its one-point deficit into a 28-21 lead heading into the fourth.</p>
+<p>Reinke hit his third 3-pointer in the final period, and Cam Richards added a three of his own. Clearfield scored 13 points in the quarter to secure the win.</p>
+<p>Reinke finished with nine points for P-O. Jace Potter added four, and Richards finished with three.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Rylan Wooster, No. 24</strong> — 14 points, P-O leading scorer.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-b-rally-falls-short-against-clearfield-28-25",
+      title: "Mounties' Fourth-Quarter Rally Falls Short Against Clearfield",
+      excerpt:
+        "Jace Potter hit two fourth-quarter 3-pointers and scored 10 points, but the Junior High B team fell to Clearfield 28-25.",
+      date: "2026-12-21T17:18:00-05:00",
+      image: "jh-b-clearfield-dec-21",
+      height: 1305,
+      alt: "The Mountie Musket recap: Clearfield wins Junior High B game 28-25, with Jace Potter as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Jace Potter hit two 3-pointers in the fourth quarter and finished with a team-high 10 points, but the Philipsburg-Osceola Junior High B Team fell to Clearfield 28-25 on Monday at P-O High School.</p>
+<p>Clearfield led 9-3 after the first quarter. The Mounties outscored the Bison 10-8 in the second to cut the deficit to 17-13 at halftime. Clearfield held P-O to two points in the third and carried a 22-15 lead into the final quarter.</p>
+<p>Potter's two 3-pointers accounted for six of P-O's 10 fourth-quarter points. The Mounties held Clearfield to six points in the period and trimmed the seven-point deficit to three by the final buzzer.</p>
+<p>Rylan Wooster added six points for P-O, and Santino Reinke scored five. Cam Richards and Nolan Potter finished with two points apiece. J. Johnson led Clearfield with nine points.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Jace Potter</strong> — 10 points, two 3-pointers in the fourth.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
       slug: "varsity-falls-to-central-cambria-83-54",
       title: "Mounties Rally in Third: Central Cambria Wins 83-54",
       excerpt:
