@@ -206,6 +206,80 @@ export const STATIC_NEWS_POSTS: BlogPostDocument[] = [
 <p><strong>One Team. One Goal. One Purpose.</strong></p>`,
     },
     {
+      slug: "varsity-desimone-scores-20-central-66-36",
+      title: "DeSimone Scores 20 as Mounties Fall to Central, 66-36",
+      excerpt:
+        "Nick DeSimone led P-O with 20 points and three three-pointers in a 66-36 varsity road loss at Central High School.",
+      date: "2026-12-23T22:30:00-05:00",
+      image: "varsity-central-dec-23",
+      height: 1094,
+      alt: "The Mountie Musket recap: Central tops Mounties 66-36, with Nick DeSimone as player spotlight",
+      tags: ["varsity", "recap"],
+      content: `<p>Nick DeSimone led Philipsburg-Osceola with 20 points and three three-pointers in a 66-36 varsity boys basketball loss Wednesday at Central High School.</p>
+<p>The Mounties trailed 17-12 after the first quarter. Central outscored P-O 20-2 in the second to take a 37-14 halftime lead. The Mounties scored 11 points in each of the final two quarters.</p>
+<p>L. Foley added five points for P-O, Brady Mason scored four and Mason Klingler hit a three-pointer. Robert McClenahan and Lucas Beish finished with two points apiece. Dickson led Central with 17 points, and Mathler added 14.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Nick DeSimone, No. 13</strong> — 20 points, 3 three-pointers.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-b-davis-leads-mounties-past-central-34-24",
+      title: "Davis Leads Mounties Past Central, 34-24",
+      excerpt:
+        "Israel Davis scored 18 points and had seven steals as the Junior High B team beat Central 34-24.",
+      date: "2026-12-23T22:20:00-05:00",
+      image: "jh-b-central-dec-23",
+      height: 1500,
+      alt: "The Mountie Musket recap: Mounties pull away from Central 34-24, with Israel Davis as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Israel Davis scored 18 points and came up with seven steals as the Philipsburg-Osceola Junior High B Team beat Central 34-24 on Wednesday.</p>
+<p>The Mounties trailed 8-4 after the first quarter but held Central to two points in the second to take a 14-10 halftime lead. P-O outscored Central 14-8 in the third quarter, stretching its lead to 28-18 heading into the fourth.</p>
+<p>Davis shot 7-for-12 from the field and added three rebounds and two assists. Rylan Wooster chipped in six points and four rebounds. Jace Potter and Nolan Potter each hit a three-pointer, with Jace adding four steals and Nolan handing out a team-high three assists.</p>
+<p>P-O finished with 14 steals and 10 fast-break points. Davis accounted for half of the Mounties' steals and more than half of their scoring.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Israel Davis, No. 25</strong> — 18 points, 7 steals, 3 rebounds, 2 assists.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "junior-high-a-wooster-scores-13-central-48-33",
+      title: "Wooster Scores 13 as Mounties Fall to Central, 48-33",
+      excerpt:
+        "Rylan Wooster scored a team-high 13 points and Israel Davis added 12 as the Junior High A team fell 48-33 at Central High School.",
+      date: "2026-12-23T22:10:00-05:00",
+      image: "jh-a-central-dec-23",
+      height: 1500,
+      alt: "The Mountie Musket recap: Central tops Mounties 48-33, with Rylan Wooster as player spotlight",
+      tags: ["junior-high", "recap"],
+      content: `<p>Rylan Wooster scored a team-high 13 points and Israel Davis added 12 as the Philipsburg-Osceola Junior High A Team fell 48-33 on Wednesday at Central High School.</p>
+<p>Central jumped out to a 17-7 lead after the first quarter and outscored P-O 15-6 in the third. The Mounties had their best scoring quarter in the fourth, putting up 12 points while holding Central to eight.</p>
+<p>Jace Potter and Nolan Potter each knocked down a three-pointer for P-O, and Santino Reinke added two points.</p>
+<h2>Player Spotlight</h2>
+<p><strong>Rylan Wooster, No. 34</strong> — 13 points, team high.</p>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
+      slug: "jv-central-tops-mounties-45-15",
+      title: "Central Tops JV Mounties, 45-15",
+      excerpt:
+        "L. Foley scored a team-high six points as the P-O JV boys fell 45-15 at Central High School.",
+      date: "2026-12-23T22:00:00-05:00",
+      image: "jv-central-dec-23",
+      height: 1500,
+      alt: "The Mountie Musket recap: Central tops JV Mounties 45-15, with P-O scoring leaders listed",
+      tags: ["jv", "recap"],
+      content: `<p>L. Foley scored a team-high six points as the Philipsburg-Osceola JV boys fell 45-15 on Wednesday at Central High School.</p>
+<p>Central led 17-7 after the first quarter and held P-O scoreless in the second to take a 22-7 halftime lead. The Mounties had their best offensive quarter in the third, scoring eight points, four of them from Foley.</p>
+<p>B. Coutriaux finished with five points, including P-O's only three-pointer. Brady Mason and Robert McClenahan added two points apiece.</p>
+<h2>P-O Scoring</h2>
+<ul>
+<li>L. Foley — 6</li>
+<li>B. Coutriaux — 5</li>
+<li>Brady Mason — 2</li>
+<li>Robert McClenahan — 2</li>
+</ul>
+<p><strong>One Team. One Goal. One Purpose.</strong></p>`,
+    },
+    {
       slug: "varsity-clearfield-64-48-1976-team-anniversary",
       title: "Clearfield Pulls Away in Fourth as P-O Honors Its 1976 Mounties",
       excerpt:
