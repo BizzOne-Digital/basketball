@@ -6,8 +6,8 @@ const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
   "https://mountiebasketball.com";
 
-// Site-wide share/poster image (1672x941). Per-page seo.ogImage still overrides it.
-const DEFAULT_OG_IMAGE = "/images/og-banner.png";
+// Site-wide share/poster image (1383x778). Per-page seo.ogImage still overrides it.
+const DEFAULT_OG_IMAGE = "/images/og-banner-v2.jpg";
 
 interface MetadataDefaults {
   title: string;
@@ -37,7 +37,8 @@ export function buildMetadataFromSeo(
     settings.tagline ??
     settings.headline;
 
-  const ogImage = resolveImagePath(seo?.ogImage) || DEFAULT_OG_IMAGE;
+  const customOgImage = seo?.ogImage?.path ? resolveImagePath(seo.ogImage) : "";
+  const ogImage = customOgImage || DEFAULT_OG_IMAGE;
 
   const canonical = defaults.path
     ? `${SITE_URL}${defaults.path.startsWith("/") ? defaults.path : `/${defaults.path}`}`
@@ -56,7 +57,11 @@ export function buildMetadataFromSeo(
       siteName,
       url: canonical,
       type: "website",
-      images: [{ url: ogImage, width: 1672, height: 941, alt: title }],
+      images: [
+        customOgImage
+          ? { url: ogImage, alt: title }
+          : { url: ogImage, width: 1383, height: 778, alt: title },
+      ],
     },
     twitter: {
       card: "summary_large_image",

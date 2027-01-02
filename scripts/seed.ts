@@ -140,10 +140,10 @@ async function seedSettings() {
         description:
           "Official home of Philipsburg-Osceola Mountaineer Basketball — schedule, roster, coaching staff, alumni, and program support.",
         ogImage: {
-          path: "/images/og-banner.png",
+          path: "/images/og-banner-v2.jpg",
           alt: "P-O Mountie Basketball - Elementary, Junior High, Varsity",
-          width: 1672,
-          height: 941,
+          width: 1383,
+          height: 778,
         },
       },
       footerText:
